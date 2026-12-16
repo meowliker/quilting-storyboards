@@ -1,0 +1,37 @@
+{
+  "R1": {
+    "shots": 26,
+    "real": 26,
+    "placeholders": 0
+  },
+  "R2": {
+    "shots": 90,
+    "real": 90,
+    "placeholders": 0
+  },
+  "R3": {
+    "shots": 25,
+    "real": 25,
+    "placeholders": 0
+  },
+  "R4": {
+    "shots": 20,
+    "real": 20,
+    "placeholders": 0
+  },
+  "R5": {
+    "shots": 15,
+    "real": 0,
+    "placeholders": 15
+  },
+  "A1": {
+    "shots": 80,
+    "real": 20,
+    "placeholders": 60
+  },
+  "A2": {
+    "shots": 75,
+    "real": 0,
+    "placeholders": 75
+  }
+}
