@@ -18,5 +18,11 @@
     "shots": 75,
     "real": 0,
     "placeholders": 75
+  },
+  "TF": {
+    "shots": 25,
+    "hooks": 5,
+    "stills": 14,
+    "status": "awaiting_approval"
   }
 }
